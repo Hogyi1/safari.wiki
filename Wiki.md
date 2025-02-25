@@ -1,1 +1,0 @@
-[Technical Summary](https://szofttech.inf.elte.hu/szofttech-c-2025/group-15/glitch-forge/-/wikis/technical-summary)
