@@ -31,7 +31,7 @@ Version control ensures efficient rollback to previous states and facilitates se
 ## External Planning Tools  
 To ensure smooth project planning and design:  
 - **Wireframing and UI/UX Design**: All wireframes and UI layouts are created using **Figma**.  
-- **Task Management**: Project milestones, sprints, and tasks are tracked using **Jira**.  
+- **Task Management**: Project milestones, and tasks are tracked using **GitLab**.  
 - **Documentation**: Design guidelines, feature specifications, and development notes are maintained in **Notion**.  
 
 ## Additional Technical Aspects  
