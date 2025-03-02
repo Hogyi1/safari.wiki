@@ -4,6 +4,7 @@ title: Non Functional requirements
 
 
 
+
 # Non-functional Specification
 
 ### Maintainability: 
@@ -43,6 +44,13 @@ title: Non Functional requirements
 - The user interface is intuitive and easy for anyone to navigate and understand.
 - A "Help" section is available, providing prewritten descriptions and instructions to guide the user through various game elements. 
 - No separate guide or manual is required for usage.
+
+### Environmental:
+
+- The program does not require or interact with external software or services.
+- The system requires a relatively low level of computing power. However, since it is built using Unity 3D, a dedicated graphics card is recommended for optimal performance.
+
+
 ### Operating:
 
 - The application is designed to run continuously for periods of 2-3 hours.
