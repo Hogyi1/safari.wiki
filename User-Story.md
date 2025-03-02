@@ -1,3 +1,4 @@
+# Basic interaction with the game
 ### Starting the game
 
 ---
@@ -140,4 +141,112 @@
 |  | **WHEN** | I select the _Cancel_ button|
 |  | **THEN** | The game paused menu closes|
 ---
+
+# Gameplay
+### Buying
+| 1 | Function | Story |
+|---|----------|-------|
+|  | **AS A** | Player |
+|  | **I WANT TO** | Open the shop menu|
+| 1 | **GIVEN** | The game is running and I'm in the game world |
+|  | **WHEN** | I click the Shop button|
+|  | **THEN** | The shop menu is opened|
+
+| 1 | Function | Story |
+|---|----------|-------|
+|  | **AS A** | Player |
+|  | **I WANT TO** | Buy an item|
+| 1 | **GIVEN** | The shop menu is active and I have enough money in my balance |
+|  | **WHEN** | I attempt to purchase an item|
+|  | **THEN** | The item is added to my inventory, and the cost is deducted from my balance|
+
+| 1 | Function | Story |
+|---|----------|-------|
+|  | **AS A** | Player |
+|  | **I WANT TO** | Buy an item|
+| 1 | **GIVEN** | The shop menu is active and I don't have enough money in my balance |
+|  | **WHEN** | I attempt to purchase an item|
+|  | **THEN** |A notification appears stating that I do not have enough funds, and the purchase is not completed|
+---
+### Selling
+| 1 | Function | Story |
+|---|----------|-------|
+|  | **AS A** | Player |
+|  | **I WANT TO** | Open the inventory menu|
+| 1 | **GIVEN** | The game is running and I'm in the game world |
+|  | **WHEN** | I click the Inventory button|
+|  | **THEN** | The inventory menu is opened|
+
+| 1 | Function | Story |
+|---|----------|-------|
+|  | **AS A** | Player |
+|  | **I WANT TO** | Sell an item|
+| 1 | **GIVEN** | The inventory menu is active |
+|  | **WHEN** | I choose an item to sell|
+|  | **THEN** | The item is removed from the inventory and I receive money for it|
+---
+### Building / Storing / Refilling / Upgrading
+| 1 | Function | Story |
+|---|----------|-------|
+|  | **AS A** | Player |
+|  | **I WANT TO** | Place an item |
+| 1 | **GIVEN** | The inventory menu is active |
+|  | **WHEN** | I select the item I want to place |
+|  | **THEN** | The map opens and the item is in placement mode |
+
+| 1 | Function | Story |
+|---|----------|-------|
+|  | **AS A** | Player |
+|  | **I WANT TO** | Place down selected item |
+| 1 | **GIVEN** | The item is in placement mode and I have a valid space available for placement |
+|  | **WHEN** | I attempt to place an item |
+|  | **THEN** | The item is successfully placed in the game world |
+
+| 1 | Function | Story |
+|---|----------|-------|
+|  | **AS A** | Player |
+|  | **I WANT TO** | Place down selected item |
+| 1 | **GIVEN** | The item is in placement mode and the selected area is not suitable for placement |
+|  | **WHEN** | I attempt to place an item |
+|  | **THEN** | A notification appears stating that the placement is not allowed, and the item remains placement mode |
+
+| 1 | Function | Story |
+|---|----------|-------|
+|  | **AS A** | Player |
+|  | **I WANT TO** | Quit from placement mode |
+| 1 | **GIVEN** | The item is in placement mode |
+|  | **WHEN** | I press the cancel button |
+|  | **THEN** | The game returns to the inventory menu |
+
+| 1 | Function | Story |
+|---|----------|-------|
+|  | **AS A** | Player |
+|  | **I WANT TO** | Close inventory menu |
+| 1 | **GIVEN** | The inventory menu is active |
+|  | **WHEN** | I press the cancel button |
+|  | **THEN** | The inventory menu closes |
+
+| 1 | Function | Story |
+|---|----------|-------|
+|  | **AS A** | Player |
+|  | **I WANT TO** | Select a placed item |
+| 1 | **GIVEN** | The game is running and I'm in the game world |
+|  | **WHEN** | I select an item on the map |
+|  | **THEN** | The item becomes selected and information regarding the item pops up |
+
+| 1 | Function | Story |
+|---|----------|-------|
+|  | **AS A** | Player |
+|  | **I WANT TO** | Put away a placed item |
+| 1 | **GIVEN** | The item is selected in the game world |
+|  | **WHEN** | I press the Pick up button |
+|  | **THEN** | The item is removed from the game world and stored in my inventory |
+
+| 1 | Function | Story |
+|---|----------|-------|
+|  | **AS A** | Player |
+|  | **I WANT TO** | Refill an item |
+| 1 | **GIVEN** | The item is selected in the game world |
+|  | **WHEN** | I press the Refill button |
+|  | **THEN** | The item is refilled and the cost is deducted from my balance |
 
