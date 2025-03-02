@@ -1,3 +1,6 @@
+---
+title: Non Functional requirements
+---
 # Non-functional Specification
 
 ### Efficiency:
