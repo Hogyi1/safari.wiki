@@ -2,14 +2,12 @@
 title: Non Functional requirements
 ---
 
+
 # Non-functional Specification
 
-### Efficiency:
-
-- The application ensures minimal resource consumption, with low demands on the CPU, memory, and storage.
-- It responds quickly, with input response times under 0.5 seconds even on low-end PCs.
-- Network connectivity is not required for operation.
-
+### Maintainability: 
+ - The program is designed with future enhancements in mind, allowing for the seamless addition of new features. Clear documentation supports this process, ensuring the code remains well-structured, easy to navigate, and adaptable to modifications or extensions.
+ 
 ### Dependability:
 
 - The program operates without errors under normal usage.
@@ -21,11 +19,11 @@ title: Non Functional requirements
 
 - Since the program does not store personal data or access the internet, security concerns are not applicable.
 
-### Portability:
+### Efficiency:
 
-- The application supports most personal computers running Windows 10 and 11.
-- No installation is required; the program can be executed directly after building from source.
-- Built using the Unity game engine.
+- The application ensures minimal resource consumption, with low demands on the CPU, memory, and storage.
+- It responds quickly, with input response times under 0.5 seconds even on low-end PCs.
+- Network connectivity is not required for operation.
 
 ### Acceptability:
 
@@ -33,10 +31,12 @@ title: Non Functional requirements
 - A "Help" section is available, providing prewritten descriptions and instructions to guide the user through various game elements. 
 - No separate guide or manual is required for usage.
 
-### Environmental:
+### Portability:
 
-- The program does not require or interact with external software or services.
-
+- The application supports most personal computers running Windows 10 and 11.
+- No installation is required; the program can be executed directly after building from source.
+- Built using the Unity game engine.
+ 
 ### Operating:
 
 - The application is designed to run continuously for periods of 2-3 hours.
