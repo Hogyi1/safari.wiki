@@ -3,6 +3,7 @@ title: Non Functional requirements
 ---
 
 
+
 # Non-functional Specification
 
 ### Maintainability: 
@@ -37,6 +38,11 @@ title: Non Functional requirements
 - No installation is required; the program can be executed directly after building from source.
 - Built using the Unity game engine.
  
+### Usability:
+
+- The user interface is intuitive and easy for anyone to navigate and understand.
+- A "Help" section is available, providing prewritten descriptions and instructions to guide the user through various game elements. 
+- No separate guide or manual is required for usage.
 ### Operating:
 
 - The application is designed to run continuously for periods of 2-3 hours.
