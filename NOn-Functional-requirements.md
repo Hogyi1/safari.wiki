@@ -1,6 +1,7 @@
 ---
 title: Non Functional requirements
 ---
+
 # Non-functional Specification
 
 ### Efficiency:
@@ -9,7 +10,7 @@ title: Non Functional requirements
 - It responds quickly, with input response times under 0.5 seconds even on low-end PCs.
 - Network connectivity is not required for operation.
 
-### Reliability:
+### Dependability:
 
 - The program operates without errors under normal usage.
 - In case of incorrect user input, an error message is shown, allowing users to correct and reattempt their input.
@@ -26,7 +27,7 @@ title: Non Functional requirements
 - No installation is required; the program can be executed directly after building from source.
 - Built using the Unity game engine.
 
-### Usability:
+### Acceptability:
 
 - The user interface is intuitive and easy for anyone to navigate and understand.
 - A "Help" section is available, providing prewritten descriptions and instructions to guide the user through various game elements. 
