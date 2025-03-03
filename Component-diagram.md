@@ -1,3 +1,3 @@
 # Component diagram
 **MVC** architecture using **UnityEngine**
-![Component_diagram](uploads/bf0a9186cd310d1d79e4af5379b72720/Component_diagram__1_.png)
+![Component_diagram](uploads/1e1c5eac59183f931f3b6056aa85420f/Component_diagram.jpg)
