@@ -1,6 +1,7 @@
 ---
 title: Homepage
 ---
+- [Class diagram - UNDER CONSTRUCTION]()
 - [Use case diagram](https://szofttech.inf.elte.hu/szofttech-c-2025/group-15/glitch-forge/-/wikis/Use-case-diagram)
 - [User stories](https://szofttech.inf.elte.hu/szofttech-c-2025/group-15/glitch-forge/-/wikis/User-Story)
 - [Feasibility plan](https://szofttech.inf.elte.hu/szofttech-c-2025/group-15/glitch-forge/-/wikis/Feasibility-plan)
