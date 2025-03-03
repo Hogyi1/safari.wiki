@@ -6,6 +6,7 @@ title: Homepage
 
 
 
+- [User Stories](https://szofttech.inf.elte.hu/szofttech-c-2025/group-15/glitch-forge/-/wikis/User-Story)
 - [Feasibility plan](https://szofttech.inf.elte.hu/szofttech-c-2025/group-15/glitch-forge/-/wikis/Feasibility-plan)
 - [Functional requirements](https://szofttech.inf.elte.hu/szofttech-c-2025/group-15/glitch-forge/-/wikis/Functional-Requirements)
 - [Non Functional requirements](https://szofttech.inf.elte.hu/szofttech-c-2025/group-15/glitch-forge/-/wikis/NOn-Functional-requirements)
