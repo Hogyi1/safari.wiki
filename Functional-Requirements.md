@@ -1,5 +1,11 @@
 # Functional requirements
 
+- Perzisztencia [0.5 komplexitás]
+- 3D grafika [0.5 komplexitás]
+- Vadőrök [0.5 komplexitás]
+- Orvvadászok [0.5 komplexitás]
+- Minimap [0.5 komplexitás]
+
 ## Pre-game preparations
 
 The player have to fulfill the listed requirements to start a new game:
