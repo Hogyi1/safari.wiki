@@ -2,7 +2,7 @@
 
 ## Human Resources
 - 3 Software Designers, Programmers, and Testers (3 * 200 hours)
-- 1 Scrum Master (10 hours)
+- 1 Scrum Master 
 - 1 Product Owner
 
 ## Hardware Resources
