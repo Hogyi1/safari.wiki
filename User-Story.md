@@ -161,6 +161,15 @@
 
 # Gameplay
 
+### Move
+| \# | Function | Story |
+|----|----------|-------|
+|  | **AS A** | Player |
+|  | **I WANT TO** | Move around |
+| 1 | **GIVEN** | The game is running and I'm in the game world |
+|  | **WHEN** | I press WASD and/or move my mouse |
+|  | **THEN** | Change position in the game world |
+
 ## Buying
 
 ### Open shop menu
