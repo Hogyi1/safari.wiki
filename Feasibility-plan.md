@@ -10,7 +10,7 @@
 - Medium hardware requirements
 
 ## Software Resources
-- Development Environment: Visual Studio Enterprise 2022
+- Development Environment: Visual Studio Enterprise 2022, Unity version 6
 - Version Control: GitLab
 - Image Editing Tools: Figma, Photoshop
 - Communication Channels: Discord, Messenger
