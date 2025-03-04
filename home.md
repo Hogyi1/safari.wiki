@@ -1,6 +1,7 @@
 ---
 title: Homepage
 ---
+
 - [Class diagram - UNDER CONSTRUCTION]()
 - [Use case diagram](https://szofttech.inf.elte.hu/szofttech-c-2025/group-15/glitch-forge/-/wikis/Use-case-diagram)
 - [User stories](https://szofttech.inf.elte.hu/szofttech-c-2025/group-15/glitch-forge/-/wikis/User-Story)
@@ -9,3 +10,4 @@ title: Homepage
 - [Non Functional requirements](https://szofttech.inf.elte.hu/szofttech-c-2025/group-15/glitch-forge/-/wikis/NOn-Functional-requirements)
 - [Component diagram](https://szofttech.inf.elte.hu/szofttech-c-2025/group-15/glitch-forge/-/wikis/Component-diagram)
 - [Technical Summary](https://szofttech.inf.elte.hu/szofttech-c-2025/group-15/glitch-forge/-/wikis/Technical-Summary)
+- [Wireframe and design concepts ](https://szofttech.inf.elte.hu/szofttech-c-2025/group-15/glitch-forge/-/wikis/Wireframe-and-designs)
