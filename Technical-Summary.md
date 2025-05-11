@@ -4,7 +4,7 @@
 - **Game Engine**: Unity 6  
 - **Version Control**: GitLab (collaborative development)  
 - **Graphics**: 3D, assets from the Unity Asset Store  
-- **Architecture**: Model-View-Controller (MVC)  
+- **Architecture**: Model-View-Controller-Service (MVCS)  
 
 ## Key Technological Decisions  
 
