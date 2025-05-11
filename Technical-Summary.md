@@ -18,7 +18,10 @@ The project is fully developed in 3D using the Unity 6 engine. During developmen
 To maintain a structured and sustainable codebase, the project follows the **MVC (Model-View-Controller) pattern**:  
 - **Model (Data Management)**: Handles data related to animals, plants, vehicles, and other game elements.  
 - **View (Rendering)**: Implements the game's graphical interface in Unity.  
-- **Controller (Logic & Interactions)**: Manages game mechanics, AI, and event handling.  
+- **Controller (Logic & Interactions)**: Manages game mechanics, AI, and event handling.
+
+### Services
+The project utilizes Services to encapsulate and manage independent systems that operate across MVC layers. These services handle cross-cutting concerns and reusable logic that is not specific to any single component of MVC.
 
 ## Source Code and Version Control  
 Development takes place on **GitLab**, where each developer works on their own branch and integrates changes via **Merge Requests**.  
