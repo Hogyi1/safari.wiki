@@ -12,7 +12,6 @@
 The project is fully developed in 3D using the Unity 6 engine. During development:  
 - The environment, animals, and interactive objects are built from 3D models.  
 - Animations and movement models are applied (e.g., animal movement, jeep navigation).  
-- Lighting and weather effects ensure a dynamic environment.  
 
 ### MVC Architecture  
 To maintain a structured and sustainable codebase, the project follows the **MVC (Model-View-Controller) pattern**:  
@@ -38,6 +37,6 @@ To ensure smooth project planning and design:
 - **Documentation**: Design guidelines, feature specifications, and development notes are maintained in **Notion**.  
 
 ## Additional Technical Aspects  
-- **AI and Simulation**: Animal movement and behavior are driven by heuristics and **state machines**.  
+- **AI and Simulation**: Animal movement and behavior are driven by **heuristics state machines**.  
 - **Gameplay and UI**: An interactive interface allows for park management, vehicle operation, and animal observation.  
 - **Save System**: Players can save and load game progress.  
