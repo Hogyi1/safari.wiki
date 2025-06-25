@@ -1,5 +1,5 @@
 ---
-title: Homepage
+Homepage
 ---
 
 
