@@ -1,5 +1,5 @@
 ---
-title: Class Diagram
+Class Diagram
 ---
 
 **Model Class Diagram**
